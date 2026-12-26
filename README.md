@@ -56,6 +56,9 @@ VideoPlayer 用 GStreamer + waylandsink 在词典笔屏幕上播放 /userdisk �
 
 播放结束会显示“重播”；可直接点进度条或快退后继续。
 
+声明
+
+本项目几乎完全由 Deepseek V4.1 Flash 完成。
 
 Introduction
 
@@ -110,3 +113,7 @@ In VideoPlayer, tap a folder to enter it and tap a video to play it.
 While playing, tap the screen to pause and open the menu (Exit / −10 s / Play (Replay) / +10 s / progress bar / speed).
 
 At the end of playback the menu shows “重播” (Replay); seek from the progress bar or after rewinding to play again.
+
+Acknowledgements
+
+This project is almost completely created by Deepseek V4.1 Flash.
