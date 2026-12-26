@@ -34,8 +34,6 @@ VideoPlayer 用 GStreamer + waylandsink 在词典笔屏幕上播放 /userdisk �
 
 图片查看：点击图片可全屏查看。
 
-文件导入：“开启导入”会在 8080 端口启动一个局域网 HTTP 服务，电脑浏览器打开界面即可上传/浏览 /userdisk 下的文件。
-
 音频路由：自动检测蓝牙 A2DP（bluealsa:DEV=<mac>,PROFILE=a2dp）、USB 数字耳机（tc_digital）、Type-C 模拟耳机（tc_analog）或外放（speaker），在播放中每 2 秒重新检测一次并在设备变化时自动重起管线。
 
 亮屏保持：播放/查看图片期间保持屏幕常亮。
@@ -91,8 +89,6 @@ Speed: 0.5x, 1.0x, 1.25x, 1.5x, 2x, 3x (pitch-preserving via scaletempo)
 current time / duration
 
 Image viewer: tap an image to view it full-screen.
-
-File import: “开启导入” starts a LAN HTTP server on port 8080; open the shown URL in a desktop browser to upload/browse files under /userdisk.
 
 Audio routing: detects Bluetooth A2DP (bluealsa:DEV=<mac>,PROFILE=a2dp), USB digital headset (tc_digital), Type-C analog headset (tc_analog), or speaker (speaker), re-checks every 2 s while playing, and restarts the pipeline when the output changes.
 
